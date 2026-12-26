@@ -30,7 +30,7 @@
 - API 密钥由 Android Keystore 加密保存，不进入作品数据和系统云备份
 - 只申请网络权限；导入导出由系统文件选择器授权
 
-首次启动会显示隐私同意弹窗，同意后才能进入应用。完整说明见 [隐私政策](https://bobnb25.github.io/luanbishenghua/privacy.html)。
+首次启动会显示隐私同意弹窗，同意后才能进入应用。完整说明见 [隐私政策](https://bobnb25.github.io/lanbishenghua/privacy.html)。
 
 ## 使用 AI
 
