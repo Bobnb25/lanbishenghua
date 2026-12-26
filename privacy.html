@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f0e8">
+  <title>隐私政策 · 烂笔生花</title>
+  <style>
+    :root {
+      --bg: #f1ece2;
+      --panel: #fffdf8;
+      --ink: #28231e;
+      --ink-soft: #4c453c;
+      --muted: #7b7164;
+      --faint: #a69b8d;
+      --line: rgba(68, 57, 45, 0.14);
+      --accent: #a84b33;
+      --accent-soft: #f2e2da;
+      --serif: "Noto Serif CJK SC", "Source Han Serif SC", "Songti SC", STSong, SimSun, serif;
+      --sans: "Noto Sans CJK SC", "Source Han Sans SC", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+    }
+    [data-theme="dark"] {
+      --bg: #171512;
+      --panel: #1d1b17;
+      --ink: #ece4d7;
+      --ink-soft: #c9bfb0;
+      --muted: #a19687;
+      --faint: #7f7568;
+      --line: rgba(236, 228, 215, 0.13);
+      --accent: #d58a70;
+      --accent-soft: #33231d;
+    }
+    * { box-sizing: border-box; }
+    html { background: var(--bg); }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--sans);
+      font-size: 15px;
+      line-height: 1.85;
+      -webkit-font-smoothing: antialiased;
+    }
+    .page {
+      width: min(760px, 100%);
+      margin: 0 auto;
+      padding: 28px 22px 46px;
+    }
+    .paper {
+      padding: 34px clamp(22px, 5vw, 48px) 30px;
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      background: var(--panel);
+      box-shadow: 0 12px 40px rgba(40, 32, 24, 0.08);
+    }
+    .eyebrow {
+      color: var(--accent);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+    }
+    h1 {
+      margin: 8px 0 8px;
+      font-family: var(--serif);
+      font-size: clamp(26px, 5vw, 34px);
+      line-height: 1.3;
+      letter-spacing: 0.04em;
+    }
+    .meta {
+      margin: 0 0 26px;
+      padding-bottom: 20px;
+      border-bottom: 1px solid var(--line);
+      color: var(--faint);
+      font-size: 12px;
+      line-height: 1.75;
+    }
+    h2 {
+      margin: 26px 0 8px;
+      font-family: var(--serif);
+      font-size: 17px;
+      line-height: 1.5;
+      letter-spacing: 0.02em;
+    }
+    h2::before {
+      content: "";
+      display: inline-block;
+      width: 3px;
+      height: 0.95em;
+      margin-right: 8px;
+      border-radius: 2px;
+      background: var(--accent);
+      vertical-align: -0.08em;
+    }
+    p { margin: 0 0 10px; color: var(--ink-soft); }
+    ul { margin: 4px 0 12px; padding-left: 1.25em; color: var(--ink-soft); }
+    li { margin: 4px 0; padding-left: 2px; }
+    li::marker { color: var(--accent); }
+    strong { color: var(--ink); font-weight: 650; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; text-underline-offset: 3px; }
+    .note {
+      margin: 14px 0;
+      padding: 12px 14px;
+      border: 1px solid color-mix(in srgb, var(--accent) 24%, transparent);
+      border-radius: 12px;
+      background: var(--accent-soft);
+      color: var(--ink-soft);
+      font-size: 13.5px;
+      line-height: 1.75;
+    }
+    .footer {
+      margin-top: 28px;
+      padding-top: 16px;
+      border-top: 1px solid var(--line);
+      color: var(--faint);
+      font-size: 12px;
+      line-height: 1.8;
+    }
+    @media (max-width: 520px) {
+      .page { padding: 14px 12px 28px; }
+      .paper { padding: 24px 18px 22px; border-radius: 14px; }
+      body { font-size: 14.5px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <article class="paper">
+      <span class="eyebrow">烂笔生花 · PRIVACY</span>
+      <h1>隐私政策</h1>
+      <p class="meta">适用应用：烂笔生花（包名 <strong>com.perhaps.mowen</strong>）<br>更新日期：2026 年 12 月 27 日 · 生效日期：2026 年 12 月 27 日</p>
+
+      <p>本政策说明「烂笔生花」（以下简称“本应用”）如何处理与你有关的信息。本应用是一款本地优先的中文写作工具，由个人开发者提供。我们尽量让隐私说明保持直白：<strong>本应用没有服务器，不要求注册账号，也不会自动收集或上传你的作品。</strong></p>
+
+      <h2>一、我们不收集的信息</h2>
+      <ul>
+        <li>不要求注册或登录，不收集姓名、手机号、邮箱、性别、生日等身份信息。</li>
+        <li>不接入广告、统计、推送或第三方数据分析 SDK，不使用设备广告标识符。</li>
+        <li>不读取通讯录、位置、短信、通话记录、相册等与本应用功能无关的信息。</li>
+        <li>不会在后台自动上传作品正文、标题、大纲或写作统计。</li>
+      </ul>
+
+      <h2>二、仅保存在你设备上的信息</h2>
+      <p>以下内容保存在本机应用私有目录或 WebView 本地存储中，不会因为安装本应用而发送给开发者：</p>
+      <ul>
+        <li><strong>作品数据：</strong>你创建或导入的标题、正文、大纲、分类、字数与阅读时长等。</li>
+        <li><strong>偏好设置：</strong>主题、每日写作目标、屏幕方向，以及当前作品列表状态。</li>
+        <li><strong>AI 接口配置：</strong>接口地址、模型名称和温度保存在本地；API 密钥通过 Android Keystore 加密保存在本机，不写入作品数据，也不进入应用备份。</li>
+        <li><strong>崩溃与脚本错误记录：</strong>仅写入本机文件，便于你查看或主动分享。只有你在“反馈”或“分享”中确认发送时，这些记录才会离开设备。</li>
+      </ul>
+      <p>上述信息的保存期限由你决定：删除作品、清空 AI 配置或卸载本应用后，对应的本地数据会被删除。系统备份未开启（应用已关闭备份）。</p>
+
+      <h2>三、AI 写作助手与联网</h2>
+      <div class="note">只有你主动点击 AI 功能（续写、润色、看文风、生成大纲等），并且已在设置中填写了自己的 OpenAI 兼容接口时，本应用才会把相关文本发送到该接口。</div>
+      <p>使用 AI 功能时，发送的内容可能包括：你选择的文本或正文内容、作品标题、随请求附带的操作指令。请求由设备直接发送到你配置的接口地址，不经过开发者的服务器；开发者也不会接收、保存或分析这些请求内容。</p>
+      <p>接收请求的 AI 服务提供方由你自行选择，其对信息的收集、使用、存储和跨境传输适用该服务方的隐私政策，开发者无法控制。请只配置你信任的服务，并避免在发送给 AI 的文本中包含身份证号、住址、财务信息等敏感个人信息。</p>
+      <p>如果你没有配置接口或没有点击 AI 功能，本应用不会发送正文内容，AI 相关功能保持离线。</p>
+
+      <h2>四、权限说明</h2>
+      <ul>
+        <li><strong>INTERNET：</strong>仅用于向你配置的 AI 接口发起请求。</li>
+        <li><strong>ACCESS_NETWORK_STATE：</strong>用于判断当前是否有可用网络，以便在离线时给出提示。</li>
+        <li><strong>文件选择：</strong>导入 TXT 时通过系统文件选择器获取你主动选择的文件；本应用不会扫描你的其他文件。</li>
+      </ul>
+      <p>本应用不申请存储、通讯录、位置、相机、麦克风等额外权限。</p>
+
+      <h2>五、分享、导出与反馈</h2>
+      <p>当你使用“分享 / 导出”“反馈”或“联系开发者”时，本应用会调用系统分享面板、邮件应用或剪贴板。接收方由你在系统面板中选择；发送前的最后一步由你确认。通过邮件联系时，你的邮箱地址和邮件内容会由你使用的邮件服务处理。</p>
+
+      <h2>六、第三方 SDK 与广告</h2>
+      <p>本应用未集成广告 SDK、行为分析 SDK、推送 SDK 或其他第三方数据收集组件。AI 请求直接发送至你配置的接口，属于你与服务方之间的直接通信。</p>
+
+      <h2>七、你的权利</h2>
+      <ul>
+        <li><strong>查看与导出：</strong>你可以在应用内查看作品，并通过分享 / 导出获取 TXT。</li>
+        <li><strong>更正与删除：</strong>你可以随时编辑或删除作品，清除 AI 配置，或卸载应用删除本机数据。</li>
+        <li><strong>撤回 AI 使用：</strong>清空 AI 配置或不再点击 AI 功能即可停止相关请求。</li>
+        <li><strong>规则知情：</strong>本页内容即为本应用处理个人信息的说明；如本政策更新，我们会修改本页并更新“更新日期”。</li>
+      </ul>
+
+      <h2>八、安全与未成年人保护</h2>
+      <p>本应用采用本地存储与系统密钥库减少数据暴露风险。请妥善保管你的设备与 API 密钥；设备丢失或被他人使用时，本机作品可能被查看。</p>
+      <p>本应用面向一般写作用户，不专门面向 14 周岁以下未成年人，也不会主动收集未成年人的个人信息。如未成年人使用本应用，请在监护人指导下使用 AI 功能并避免发送敏感信息。</p>
+
+      <h2>九、政策更新</h2>
+      <p>本政策会随功能变化更新。若变更涉及你权利的重大调整，我们会在应用内以适当方式提示，并在本页标注新的更新日期。更新后的政策自标注的生效日期起适用。</p>
+
+      <h2>十、联系我们</h2>
+      <p>如果你对本政策或本应用的隐私处理有疑问，可以发邮件至 <a href="mailto:Bobnb25@outlook.com">Bobnb25@outlook.com</a>。我们通常会在合理期限内回复。</p>
+
+      <p class="footer">烂笔生花 · 为你保留一块安静的纸面<br>本页面可直接用于 GitHub Pages 等静态托管；如用于应用商店，请确保审核链接可正常访问。</p>
+    </article>
+  </main>
+  <script>
+    (function () {
+      var theme = '';
+      try { theme = new URLSearchParams(location.search).get('theme') || ''; } catch (e) {}
+      if (!theme && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) theme = 'dark';
+      if (theme === 'dark') document.documentElement.setAttribute('data-theme', 'dark');
+    })();
+  </script>
+</body>
+</html>
