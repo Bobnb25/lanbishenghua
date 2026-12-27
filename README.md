@@ -7,7 +7,7 @@
 <p align="center">一个安静的中文写作工具：本地优先、自动保存、设备内校对，AI 作为可选的一支笔。</p>
 
 <p align="center">
-  <a href="https://github.com/Bobnb25/lanbishenghua/releases/download/v1.0.32/luanbishenghua-1.0.32.apk"><strong>下载 Android 版（1.0.32 · 169 KB）</strong></a>
+  <a href="https://github.com/Bobnb25/lanbishenghua/releases/download/v1.0.33/lanbishenghua-1.0.33.apk"><strong>下载 Android 版（1.0.33 · 157 KB）</strong></a>
   &nbsp;·&nbsp;
   <a href="https://bobnb25.github.io/lanbishenghua/">应用主页</a>
   &nbsp;·&nbsp;
@@ -31,11 +31,12 @@
 
 前往 [Releases](https://github.com/Bobnb25/lanbishenghua/releases) 下载最新 APK，或直接下载当前版本：
 
-- 版本：**1.0.32**（versionCode 33，2026-12-27）
-- 安装包：`luanbishenghua-1.0.32.apk`
-- 大小：173,192 字节（约 169 KB）
+- 版本：**1.0.33**（versionCode 34，2026-12-27）
+- 更新：修复横屏下 AI 助手输入框显示不全的问题
+- 安装包：`lanbishenghua-1.0.33.apk`
+- 大小：160,901 字节（约 157 KB）
 - 系统要求：Android 6.0 及以上
-- SHA-256：`984dfcadce3b0fb6f7624b00a0e3c1238ad16d320c0314280910aaeb54f278a5`
+- SHA-256：`82449356145a9a8c3df0b9114c4c82172bda289b1edc7c212d465cd8684ca87d`
 
 应用包名为 `com.perhaps.mowen`，可覆盖安装旧版本，作品与设置会保留。
 
