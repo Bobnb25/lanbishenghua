@@ -333,6 +333,21 @@
     .privacy-badges { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
     .badge { padding: 5px 10px; border: 1px solid var(--line); border-radius: 99px; color: var(--sage); font-size: 12px; background: var(--panel-soft); }
 
+    .shots { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; align-items: start; }
+    .shot {
+      margin: 0;
+      padding: 10px;
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      background: var(--panel);
+      box-shadow: 0 10px 30px rgba(40, 32, 24, 0.06);
+    }
+    [data-theme="dark"] .shot { box-shadow: 0 14px 38px rgba(0, 0, 0, 0.2); }
+    .shot img { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: 12px; }
+    .shot figcaption { display: flex; flex-direction: column; gap: 2px; padding: 10px 4px 2px; }
+    .shot strong { font-family: var(--serif); font-size: 15px; line-height: 1.5; }
+    .shot span { color: var(--muted); font-size: 12px; line-height: 1.6; }
+
     .download { padding-bottom: 90px; }
     .download-card {
       position: relative;
@@ -394,6 +409,7 @@
       .hero { padding-top: 44px; }
       .preview-wrap { max-width: 520px; }
       .feature-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .shots { grid-template-columns: repeat(2, minmax(0, 1fr)); }
       .privacy-card, .download-card { grid-template-columns: 1fr; }
       .download-card .btn { justify-self: start; }
     }
@@ -404,6 +420,18 @@
       .hero { padding: 34px 0 52px; }
       section { padding: 54px 0; }
       .feature-grid { grid-template-columns: 1fr; }
+      .shots {
+        display: grid;
+        grid-auto-flow: column;
+        grid-auto-columns: 78%;
+        grid-template-columns: none;
+        overflow-x: auto;
+        padding: 0 2px 12px;
+        scroll-snap-type: x mandatory;
+        overscroll-behavior-x: contain;
+        -webkit-overflow-scrolling: touch;
+      }
+      .shot { scroll-snap-align: start; }
       .preview-card { transform: none; }
       .actions .btn { flex: 1 1 100%; }
       .privacy-card { padding: 26px 20px; }
@@ -423,6 +451,7 @@
         <span>烂笔生花</span>
       </a>
       <nav class="nav" aria-label="页面导航">
+        <a href="#screens">界面</a>
         <a href="#features">功能</a>
         <a href="#ai">AI</a>
         <a href="#privacy">隐私</a>
@@ -475,6 +504,34 @@
             </div>
           </div>
           <p class="caption">界面示意 · 实际以应用内为准</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="screens" aria-labelledby="screens-title">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker">Actual screens</p>
+          <h2 id="screens-title">界面就是这样。</h2>
+          <p>下面都是应用内实际截图：写作、结构、AI 对话和接口设置。</p>
+        </div>
+        <div class="shots">
+          <figure class="shot">
+            <img src="assets/screenshots/writing.jpg" width="720" height="1584" loading="lazy" decoding="async" alt="烂笔生花正文写作界面">
+            <figcaption><strong>正文写作</strong><span>自动保存 · 设备内校对</span></figcaption>
+          </figure>
+          <figure class="shot">
+            <img src="assets/screenshots/outline-map.jpg" width="720" height="1584" loading="lazy" decoding="async" alt="烂笔生花大纲与思维导图界面">
+            <figcaption><strong>大纲 · 思维导图</strong><span>先把结构搭起来</span></figcaption>
+          </figure>
+          <figure class="shot">
+            <img src="assets/screenshots/ai-assistant.jpg" width="720" height="1584" loading="lazy" decoding="async" alt="烂笔生花 AI 写作助手对话界面">
+            <figcaption><strong>AI 写作助手</strong><span>续写 · 润色 · 提纲 · 看文风</span></figcaption>
+          </figure>
+          <figure class="shot">
+            <img src="assets/screenshots/ai-settings.jpg" width="720" height="1584" loading="lazy" decoding="async" alt="烂笔生花连接 AI 写作助手设置界面">
+            <figcaption><strong>连接自己的 AI</strong><span>兼容接口 · 密钥保存在本机</span></figcaption>
+          </figure>
         </div>
       </div>
     </section>

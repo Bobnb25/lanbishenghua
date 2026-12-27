@@ -14,6 +14,19 @@
   <a href="https://bobnb25.github.io/lanbishenghua/privacy.html">隐私政策</a>
 </p>
 
+## 界面
+
+<table>
+  <tr>
+    <td align="center" width="50%"><img src="assets/screenshots/writing.jpg" alt="正文写作" width="100%"><br><sub>正文写作</sub></td>
+    <td align="center" width="50%"><img src="assets/screenshots/outline-map.jpg" alt="大纲与思维导图" width="100%"><br><sub>大纲 · 思维导图</sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="50%"><img src="assets/screenshots/ai-assistant.jpg" alt="AI 写作助手" width="100%"><br><sub>AI 写作助手</sub></td>
+    <td align="center" width="50%"><img src="assets/screenshots/ai-settings.jpg" alt="连接 AI 写作助手" width="100%"><br><sub>连接自己的 AI</sub></td>
+  </tr>
+</table>
+
 ## 下载
 
 前往 [Releases](https://github.com/Bobnb25/lanbishenghua/releases) 下载最新 APK，或直接下载当前版本：
