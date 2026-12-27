@@ -16,7 +16,7 @@
 
 ## 下载
 
-前往 [Releases](../../releases/latest) 下载最新 APK，或直接下载当前版本：
+前往 [Releases](https://github.com/Bobnb25/lanbishenghua/releases) 下载最新 APK，或直接下载当前版本：
 
 - 版本：**1.0.32**（versionCode 33，2026-12-27）
 - 安装包：`luanbishenghua-1.0.32.apk`
